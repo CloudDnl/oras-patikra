@@ -1,4 +1,4 @@
-name: Oro testai
+name: Oro testas
 on:
   push:
   pull_request:
